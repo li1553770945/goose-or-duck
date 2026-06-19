@@ -1,0 +1,11 @@
+# YOLO 数据集配置 — 鹅腿 vs 鸭腿
+# 文档: https://docs.ultralytics.com/zh/datasets/detect/
+
+path: .
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: goose_leg   # 鹅腿
+  1: duck_leg    # 鸭腿

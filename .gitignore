@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+!**/.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# YOLO / ML outputs
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.tflite
+*.mlpackage
+*.ncnn
+wandb/
+!dataset/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw and generated training data
+raw_images/
+raw_labels/
+dataset/goose_duck_legs/images/**/*
+dataset/goose_duck_legs/labels/**/*
+!dataset/goose_duck_legs/images/**/
+!dataset/goose_duck_legs/labels/**/
+!dataset/goose_duck_legs/images/**/.gitkeep
+!dataset/goose_duck_legs/labels/**/.gitkeep
